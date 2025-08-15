@@ -1,0 +1,11 @@
+packages:
+  # 主项目
+  - 'main-project'
+  # 子目录下所有项目
+  - 'web/**'
+  # common
+  - 'common'
+  # packages
+  - 'packages/**'
+  # other
+  - 'other/**'

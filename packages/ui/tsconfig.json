@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "es5", // 输出的代码要兼容的 JavaScript 版本
+    "module": "esnext", // 使用 ES 模块
+    "jsx": "react", // 使用 JSX 语法
+    "esModuleInterop": true, // 使模块之间更好的兼容
+    "skipLibCheck": true, // 跳过库文件的类型检查
+    "strict": true // 开启严格模式
+  },
+  "include": ["*.tsx", "node_modules/Button.tsx"]
+}
